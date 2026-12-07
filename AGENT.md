@@ -16,7 +16,7 @@ output is a valid GitHub Markdown table.
 
 ## Files
 
-- `main.py` — the line itself, run as written: `python3 main.py < data.csv`.
+- `one-line.py` — the line itself, run as written: `python3 one-line.py < data.csv`.
 - `main.ts` — holds the line, gates it (1–500 chars, single non-blank line),
   writes `/output/entry.txt`, reads it back and verifies a byte-identical
   round-trip with no trailing newline, plus a UTF-8 byte-length guard.
@@ -26,6 +26,6 @@ output is a valid GitHub Markdown table.
 ## Run
 
 ```sh
-python3 main.py < data.csv   # the line itself
+python3 one-line.py < data.csv   # the line itself
 node main.ts                 # writes /output/entry.txt
 ```

@@ -19,7 +19,7 @@ Pipe any CSV into it and it prints a paste-ready GitHub Markdown table — heade
 ## Demo
 
 ```sh
-printf 'name,age,city\nAda,36,Jakarta\nBudi,29,Bandung\n' | python3 main.py
+printf 'name,age,city\nAda,36,Jakarta\nBudi,29,Bandung\n' | python3 one-line.py
 ```
 
 ```
@@ -32,7 +32,7 @@ printf 'name,age,city\nAda,36,Jakarta\nBudi,29,Bandung\n' | python3 main.py
 ## Run it
 
 ```sh
-python3 main.py < data.csv   # the line itself, run as written
+python3 one-line.py < data.csv   # the line itself, run as written
 node main.ts                 # writes the line to /output/entry.txt
 ```
 
